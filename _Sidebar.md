@@ -1,7 +1,7 @@
 
 ### Design
  
-[Folha de Estilo] (Folha de Estilo)
+:white_check_mark: [Folha de Estilo](Folha de Estilo)
 
 ### Gerência de Projeto
 
