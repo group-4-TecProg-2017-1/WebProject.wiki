@@ -1,11 +1,11 @@
 
 ### Design
  
-> :white_check_mark: [Folha de Estilo](Folha de Estilo)
+> :white_check_mark: (Folha de Estilo)
 
 ### Gerência de Projeto
 
-> :ballot_box_with_check: [Cronograma geral](Cronograma)  
+> :ballot_box_with_check: (Cronograma)  
 
 
 
