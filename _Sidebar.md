@@ -1,7 +1,7 @@
 
 ### Design
  
-[Folha de Estilo](Folha de Estilo)
+[Folha_de_Estilo](Folha de Estilo)
 
 ### Gerência de Projeto
 
