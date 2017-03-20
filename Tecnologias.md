@@ -23,7 +23,7 @@ Laravel é um framework livre, de código aberto e projetado para o desenvolvime
 
 ## 3. Composer
 
-Composer is an application-level package manager for the PHP programming language that provides a standard format for managing dependencies of PHP software and required libraries.
+Composer é um gerenciador de pacotes em nível de aplicativo para a linguagem de programação PHP que fornece um formato padrão para gerenciar dependências de software PHP e as bibliotecas necessárias.
 
 ---
 
