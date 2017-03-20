@@ -7,6 +7,10 @@ Data|Version|Description|Author
 -----|------|---------|-------
 20/03/2017|1.0|Document creation| João 
 
+---
+
+## The guide
+
 This guide extends and expands on [PSR-1], the basic coding standard.
 
 The intent of this guide is to reduce cognitive friction when scanning code
