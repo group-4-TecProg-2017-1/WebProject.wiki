@@ -3,7 +3,6 @@
 Project of the discipline of Programming Techniques of the course of Software Engineering of the University of Brasília
 
 
-Bem vindo à Wiki do Projeto do Centro de Ensino Médio 01 do Gama (CG) !
 
 ## Team
 
