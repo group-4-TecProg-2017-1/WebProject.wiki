@@ -6,7 +6,7 @@ Project of the discipline of Programming Techniques of the course of Software En
 
 ## Team
 
-| Nome |  E-mail  |   Github  |  
+| Name |  E-mail  |   Github  |  
 |---|:---:|--- |
 |Átilla Emiliano|atilla.gallio@gmail.com|[@atillagallio](https://github.com/atillagallio)|  
 |Ebenezer Andrade|ebenezer.andrade1@gmail.com|[@ebenezerandrade](https://github.com/ebenezerandrade)|  
