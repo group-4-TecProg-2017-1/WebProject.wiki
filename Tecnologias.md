@@ -38,5 +38,5 @@ GitHub is a web-based Git or version control repository and Internet hosting ser
 
 ---
 
-## 5 (Static Analysis Tool)
+## 5 (Ferramenta de análise estática)
 
