@@ -1,15 +1,16 @@
-* [Home](https://github.com/group-4-TecProg-2017-1/WebProject/wiki) ([pt-br](Pagina-Inicial))
+* [Home](https://github.com/group-4-TecProg-2017-1/WebProject/wiki) ([pt-br](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Pagina-Inicial))
 
 ### Design
  
-* [Coding Guide](Coding-Guide) ([pt-br](Folha-de-estilo))
+* [Coding Guide](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Coding-Guide) ([pt-br](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Folha-de-estilo))
+* [Technologies](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Technologies) ([pt-br](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Tecnologias))
 
 ### Project management
 
-* [Schedule](Schedule) ([pt-br](Cronograma))
+* [Schedule](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Schedule) ([pt-br](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Cronograma))
 
 ### Development artifacts
-* [Vision](Vision) ([pt-br](Documento-de-visao))
+* [Vision](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Vision) ([pt-br](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Documento-de-visao))
 
 
 
