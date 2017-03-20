@@ -4,6 +4,13 @@
 
 ---
 
+### Version history
+Data|Version|Description|Author
+-----|------|---------|-------
+20/03/2017|1.0|Document creation| João 
+
+---
+
 ## 1. PHP 7
 
 PHP is a popular general-purpose scripting language that is especially suited to web development. PHP is the most popular server-side programming language with 82.6% of market share. Here is some popular sites that uses PHP:
