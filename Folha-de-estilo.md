@@ -1,5 +1,11 @@
 Coding Style Guide
 ==================
+
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+20/03/2017|1.0|Create of document| João 
+
 [[Coding Style Guide PT-BR]]
 
 This guide extends and expands on [PSR-1], the basic coding standard.
