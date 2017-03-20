@@ -34,7 +34,7 @@ Composer é um gerenciador de pacotes em nível de aplicativo para a linguagem d
 
 ## 4. GitHub
 
-GitHub is a web-based Git or version control repository and Internet hosting service. It offers all of the distributed version control and source code management (SCM) functionality of Git as well as adding its own features. It provides access control and several collaboration features such as bug tracking, feature requests, task management, and wikis for every project.
+GitHub é uma versão do Git baseada na web ou um repositório de controle de versão e serviço de hospedagem na Internet. Ela oferece todo o controle de versão distribuído e a funcionalidade do Git de gerência de código-fonte (source code management - SCM) assim como adiciona as suas próprias funcionalidades. Ela fornece controle de acesso e vários recursos de colaboração como rastreamento de bugs, pedido de colaboração, gerenciamento de tarefas e wikis para cada projeto.
 
 ---
 
