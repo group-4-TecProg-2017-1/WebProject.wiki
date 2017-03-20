@@ -2,7 +2,7 @@
 
 ### Design
  
-* [Coding Guide](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Coding-Guide) ([pt-br](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Folha-de-estilo))
+* [Coding Style Guide](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Coding-Style-Guide) ([pt-br](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Folha-de-estilo))
 * [Technologies](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Technologies) ([pt-br](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Tecnologias))
 
 ### Project management
