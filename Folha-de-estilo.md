@@ -4,7 +4,7 @@ Coding Style Guide
 ### Version history
 Data|Version|Description|Autor
 -----|------|---------|-------
-20/03/2017|1.0|Create of document| João 
+20/03/2017|1.0|Creation of document| João 
 
 [[Coding Style Guide PT-BR]]
 
