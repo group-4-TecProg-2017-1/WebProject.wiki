@@ -13,15 +13,21 @@ PHP is a popular general-purpose scripting language that is especially suited to
 
 ---
 
-## 2. Laravel
+## 2. Laravel 5.4
+
+Laravel is a free, open-source PHP web framework and intended for the development of web applications following the model–view–controller (MVC) architectural pattern. Some of the features of Laravel are a modular packaging system with a dedicated dependency manager, different ways for accessing relational databases, utilities that aid in application deployment and maintenance, and its orientation toward syntactic sugar.
 
 ---
 
 ## 3. Composer
 
+Composer is an application-level package manager for the PHP programming language that provides a standard format for managing dependencies of PHP software and required libraries.
+
 ---
 
 ## 4. GitHub
+
+GitHub is a web-based Git or version control repository and Internet hosting service. It offers all of the distributed version control and source code management (SCM) functionality of Git as well as adding its own features. It provides access control and several collaboration features such as bug tracking, feature requests, task management, and wikis for every project.
 
 ---
 
