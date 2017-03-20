@@ -1,12 +1,11 @@
 Coding Style Guide
-==================
+
+[Versão em inglês](Coding-Style-Guide)
 
 ### Version history
 Data|Version|Description|Autor
 -----|------|---------|-------
 20/03/2017|1.0|Creation of document| João 
-
-[[Coding Style Guide PT-BR]]
 
 This guide extends and expands on [PSR-1], the basic coding standard.
 
