@@ -1,5 +1,3 @@
-# Folha de Estilo
-
 [Versão em inglês](Coding-Style-Guide)
 
 ### Histórico de versão
