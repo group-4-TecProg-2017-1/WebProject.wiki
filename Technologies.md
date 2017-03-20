@@ -1,6 +1,6 @@
 # Technologies
 
-[Portuguese version](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Tecnologias)
+[Portuguese version](Tecnologias)
 
 ---
 
