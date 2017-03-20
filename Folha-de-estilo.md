@@ -2,7 +2,7 @@ Coding Style Guide
 ==================
 
 ### Histórico da Revisão
-Data|Versão|Descrição|Autor
+Data|Version|Description|Autor
 -----|------|---------|-------
 20/03/2017|1.0|Create of document| João 
 
