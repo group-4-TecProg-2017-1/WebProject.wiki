@@ -2,14 +2,14 @@
 
 ### Design
  
-* [Coding Guide ](Coding-Guide) ([pt-br](Folha-de-estilo))
+* [Coding Guide](Coding-Guide) ([pt-br](Folha-de-estilo))
 
 ### Project management
 
-* [Schedule ](Schedule) ([pt-br](Cronograma))
+* [Schedule](Schedule) ([pt-br](Cronograma))
 
 ### Development artifacts
-* [Vision ](Vision) ([pt-br](Documento-de-visao))
+* [Vision](Vision) ([pt-br](Documento-de-visao))
 
 
 
