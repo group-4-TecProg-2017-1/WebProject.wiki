@@ -1,11 +1,11 @@
-Coding Style Guide
+# Folha de Estilo
 
 [Versão em inglês](Coding-Style-Guide)
 
-### Version history
-Data|Version|Description|Autor
+### Histórico de versão
+Data|Versão|Descrição|Autor
 -----|------|---------|-------
-20/03/2017|1.0|Creation of document| João 
+20/03/2017|1.0|Criação do documento| João 
 
 This guide extends and expands on [PSR-1], the basic coding standard.
 
