@@ -1,16 +1,15 @@
-* [Home](https://github.com/group-4-TecProg-2017-1/WebProject/wiki)
+* [Home](https://github.com/group-4-TecProg-2017-1/WebProject/wiki) ([pt-br](Pagina-Inicial))
 
 ### Design
  
-* [Style Sheet](Folha-de-estilo)
+* [Coding Guide ](Coding-Guide) ([pt-br](Folha-de-estilo))
 
 ### Project management
 
-* [Cronograma](Cronograma)  
+* [Schedule ](Schedule) ([pt-br](Cronograma))
 
-
-### Artefatos de Desenvolvimento
-* [Documento de Visão](Documento-de-visao)
+### Development artifacts
+* [Vision ](Vision) ([pt-br](Documento-de-visao))
 
 
 
