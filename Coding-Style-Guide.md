@@ -1,5 +1,3 @@
-# Coding Style Guide
-
 [Portuguese version](Folha-de-estilo)
 
 ### Version history
