@@ -15,9 +15,15 @@ PHP is a popular general-purpose scripting language that is especially suited to
 
 ## 2. Laravel
 
+---
+
 ## 3. Composer
 
+---
+
 ## 4. GitHub
+
+---
 
 ## 5 (Static Analysis Tool)
 
