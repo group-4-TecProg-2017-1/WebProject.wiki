@@ -1,12 +1,10 @@
 ## Web Project
 
-Project of the discipline of Programming Techniques of the course of Software Engineering of the University of Brasília
-
-
+Project of the course of Programming Techniques of the graduation in Software Engineering of the University of Brasilia.
 
 ## Team
 
-| Name |  E-mail  |   Github  |  
+| Name |  E-mail  |   GitHub  |  
 |---|:---:|--- |
 |Átilla Emiliano|atilla.gallio@gmail.com|[@atillagallio](https://github.com/atillagallio)|  
 |Ebenezer Andrade|ebenezer.andrade1@gmail.com|[@ebenezerandrade](https://github.com/ebenezerandrade)|  
