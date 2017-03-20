@@ -4,6 +4,13 @@
 
 ---
 
+### Histórico de versão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+20/03/2017|1.0|Criação do documento| João
+
+---
+
 ## 1. PHP 7
 
 PHP é uma popular linguagem de script para propósitos gerais que é especialmente adequada para desenvolvimento web. PHP é a mais popular linguagem de programação de servidor com 82,6% de participação no mercado. Aqui estão alguns sites populares que usam PHP:
