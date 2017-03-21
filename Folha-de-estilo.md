@@ -24,7 +24,7 @@ As regras de estilo aqui são derivadas de pontos comuns entre os vários projet
 1. Visão Geral
 -----------
 
-- O código DEVE seguir um "guia de estilo de codificação" PSR [[PSR-1]].
+- O código DEVE seguir um "guia de estilo de codificação" PSR [PSR-1].
 
 - Código deve usar 4 espaços para recuo, não tabs.
 
