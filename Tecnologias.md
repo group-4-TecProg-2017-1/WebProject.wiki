@@ -22,7 +22,9 @@ PHP é uma popular linguagem de script para propósitos gerais que é especialme
 
 ## 2. Laravel 5.4
 
-Laravel é um framework livre, de código aberto e projetado para o desenvolvimento de aplicações web com a linguagem PHP seguindo o padrão arquitetural modelo-visão-controle (MVC). Algumas das funcionalidades do Laravel são o sistema de modular de pacotes com gerenciador dedicado de dependências, as diferentes maneiras de acessar os bancos de dados relacionais, as ferramentas que ajudam na manutenção e na implantação da aplicação e a sua orientação em direção ao açúcar sintático.
+Laravel é um framework livre, de código aberto e projetado para o desenvolvimento de aplicações web com a linguagem PHP seguindo o padrão arquitetural modelo-visão-controle (MVC). Algumas das funcionalidades do Laravel são o sistema de modular de pacotes com gerenciador dedicado de dependências, as diferentes maneiras de acessar os bancos de dados relacionais, as ferramentas que ajudam na manutenção e na implantação da aplicação e a sua orientação em direção ao açúcar sintático. O Laravel foi considerado o melhor framework de desenvolvimento para a linguagem PHP de acordo com o score do site G2Crowd.
+
+(Fonte: [G2Crowd](https://www.g2crowd.com/categories/php-web-frameworks?utf8=%E2%9C%93&order=g2_score))
 
 ---
 
