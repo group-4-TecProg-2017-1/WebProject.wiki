@@ -1,6 +1,6 @@
 ## Web Project
 
-Project of the course of Programming Techniques of the graduation in Software Engineering of the University of Brasilia.
+Project of the course Programming Techniques as part of the undergraduate major in Software Engineering at University of Brasilia.
 
 ## Team
 
