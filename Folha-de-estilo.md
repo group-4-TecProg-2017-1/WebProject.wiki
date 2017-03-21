@@ -16,21 +16,17 @@ A intenção deste guia é reduzir o atrito cognitivo ao digitalizar códigos de
 As regras de estilo aqui são derivadas de pontos comuns entre os vários projetos membros. Quando vários autores colaboram em vários projetos, ajuda a ter um conjunto de diretrizes a serem usadas entre todos esses projetos. Assim, o benefício deste guia não está nas próprias regras, mas na partilha dessas regras.
 
 
-The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD",
-"SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be
-interpreted as described in [RFC 2119].
-
 [RFC 2119]: http://www.ietf.org/rfc/rfc2119.txt
 [PSR-0]: https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md
 [PSR-1]: https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md
 
 
-1. Overview
+1. Visão Geral
 -----------
 
-- Code MUST follow a "coding style guide" PSR [[PSR-1]].
+- O código DEVE seguir um "guia de estilo de codificação" PSR [[PSR-1]].
 
-- Code MUST use 4 spaces for indenting, not tabs.
+- Código deve usar 4 espaços para recuo, não tabs.
 
 - There MUST NOT be a hard limit on line length; the soft limit MUST be 120
   characters; lines SHOULD be 80 characters or less.
