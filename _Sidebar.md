@@ -10,7 +10,7 @@
 * [Schedule](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Schedule) ([pt-br](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Cronograma))
 
 ### Development artifacts
-* [Vision](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Vision) ([pt-br](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Documento-de-visao))
+* [Vision](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Vision) ([pt-br](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Documento-de-Visao))
 
 
 
