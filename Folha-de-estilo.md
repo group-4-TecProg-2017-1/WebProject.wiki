@@ -3,23 +3,18 @@
 ### Histórico de versão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-20/03/2017|1.0|Criação do documento| João 
+20/03/2017|1.0|Criação do documento| Ebenezer 
 
 ---
 
 ## O guia
 
-This guide extends and expands on [PSR-1], the basic coding standard.
+Este guia estende e expande o [PSR-1], o padrão básico de codificação.
 
-The intent of this guide is to reduce cognitive friction when scanning code
-from different authors. It does so by enumerating a shared set of rules and
-expectations about how to format PHP code.
+A intenção deste guia é reduzir o atrito cognitivo ao digitalizar códigos de diferentes autores. Ele faz isso enumerando um conjunto compartilhado de regras e expectativas sobre como formatar o código PHP.
 
-The style rules herein are derived from commonalities among the various member
-projects. When various authors collaborate across multiple projects, it helps
-to have one set of guidelines to be used among all those projects. Thus, the
-benefit of this guide is not in the rules themselves, but in the sharing of
-those rules.
+As regras de estilo aqui são derivadas de pontos comuns entre os vários projetos membros. Quando vários autores colaboram em vários projetos, ajuda a ter um conjunto de diretrizes a serem usadas entre todos esses projetos. Assim, o benefício deste guia não está nas próprias regras, mas na partilha dessas regras.
+
 
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD",
 "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be
