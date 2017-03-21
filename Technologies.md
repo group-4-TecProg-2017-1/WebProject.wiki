@@ -1,5 +1,3 @@
-# Technologies
-
 [Portuguese version](Tecnologias)
 
 ---
