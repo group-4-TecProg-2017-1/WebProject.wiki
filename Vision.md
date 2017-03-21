@@ -23,6 +23,15 @@ Impacto| TO DO|
 Solução| TO DO| 
 
 
+---
+
+
+### Resumo dos Usuários
+
+Nome|Descrição|Responsabilidade|Envolvidos
+----|---------|----------------|----------
+Administrador|Faz o gerenciamento do sistema e diversos tipos de cadastros relacionados a monitoria| TO DO  | TO DO 
+Usuário padrão|Possui permissão para visualizar informações a respeito das monitorias e configurações pessoais |TO DO | TO DO|  
 
 
 ---
