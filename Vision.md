@@ -20,9 +20,9 @@ Date|Version|Description|Author
 
 Type|Description|
 ----|---------|
-Problem| TO DO| 
-Impact| TO DO| 
-Solution| TO DO| 
+Problem|Lack of information about room's diponibility and monitor's (student's) schedule| 
+Impact|Bad management of all the involved student's time, delayed/cancelled monitoring| 
+Solution|Development of a Web Application that is able to display monitoring availability to all students, schedule management for monitors and meetings management| 
 
 
 ---
