@@ -1,26 +1,27 @@
-### Histórico de versão
-Data|Versão|Descrição|Autor
+### Version history
+Date|Version|Description|Author
 -----|------|---------|-------
-21/03/2017|1.0|Template Inicial| Iago Carvalho  
+21/03/2017|1.0|Initial Template| Iago Carvalho  
 
 ---
 
-## Introdução
+## Introduction
 <br></br>
 
-### Objetivo
+### Objective
  
- * O objetivo desse documento é permitir ao leitor visualizar o sistema como um todo, compreendendo desse modo a necessidade do mesmo e em qual contexto a aplicação está inserida, assim como os objetivos e metas que pretendemos alcançar com a sua construção. O documento tem ainda como finalidade tornar visíveis as diversas características e funcionalidades do sistema para os envolvidos no seu desenvolvimento para que a equipe possa trabalhar de maneira produtiva e em sincronia.
+ * This document's objective is to allow the reader to visualize the system as a whole, comprehending like that the necessity of the system and in which context the application is inserted, just like the objectives and goals that we wish to achieve with it development. The document also has the finality to make visible the diversed caracteristics and funcionalities of the system to the people involved with it's development so that the team is able to work synchronized in a productive way. 
+
 
 <br></br>
 
-### Descrição do problema
+### Problem's Description
 
-Tipo|Descrição|
+Type|Description|
 ----|---------|
-Problema| TO DO| 
-Impacto| TO DO| 
-Solução| TO DO| 
+Problem| TO DO| 
+Impact| TO DO| 
+Solution| TO DO| 
 
 
 ---
@@ -28,7 +29,7 @@ Solução| TO DO|
 
 ### Resumo dos Usuários
 
-Nome|Descrição|Responsabilidade|Envolvidos
+Name|Description|Responsibility|Involved
 ----|---------|----------------|----------
 Administrador|Faz o gerenciamento do sistema e diversos tipos de cadastros relacionados a monitoria| TO DO  | TO DO 
 Usuário padrão|Possui permissão para visualizar informações a respeito das monitorias e configurações pessoais |TO DO | TO DO|  
