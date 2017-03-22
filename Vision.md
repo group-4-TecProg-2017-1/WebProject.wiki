@@ -1,7 +1,8 @@
 ### Version history
 Date|Version|Description|Author
 -----|------|---------|-------
-21/03/2017|1.0|Initial Template| Iago Carvalho  
+21/03/2017|1.0|Initial Template| Iago Carvalho
+22/03/2017|2.0|Translation/development|Iago Carvalho  
 
 ---
 
@@ -27,12 +28,13 @@ Solution| TO DO|
 ---
 
 
-### Resumo dos Usuários
+### User Summary
 
 Name|Description|Responsibility|Involved
 ----|---------|----------------|----------
-Administrador|Faz o gerenciamento do sistema e diversos tipos de cadastros relacionados a monitoria| TO DO  | TO DO 
-Usuário padrão|Possui permissão para visualizar informações a respeito das monitorias e configurações pessoais |TO DO | TO DO|  
+Admin|System management and permission attribution| Permission settings management, users management and restricted system management |System developers, Employees|
+Monitor|Monitoring register and parcial system management|Room's availability management, monitoring management, Monitor's availability registration|Monitors associated with certain disciplines|
+Standard User|Has permission to acess and visualize monitoring information|Personal information settings management, participation confirmation and visualize information and data about monitoring (search and filtering) |Students|  
 
 
 ---
