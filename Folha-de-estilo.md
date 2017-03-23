@@ -39,18 +39,16 @@ As regras de estilo aqui são derivadas de pontos comuns entre os vários projet
 
 - A visibilidade DEVE ser declarada em todas as propriedades e métodos; 'Abstract' e 'Final' DEVEM ser declarados antes da visibilidade; 'Static' DEVE ser declarado após a visibilidade. 
 
-- Control structure keywords MUST have one space after them; method and
-  function calls MUST NOT.
 
-- Opening braces for control structures MUST go on the same line, and closing
-  braces MUST go on the next line after the body.
+- Palavras chaves de estruturas de controle DEVEM ter um espaço após eles; Método e chamadas de função NÃO DEVEM. 
 
-- Opening parentheses for control structures MUST NOT have a space after them,
-  and closing parentheses for control structures MUST NOT have a space before.
+- Abrindo chaves para estruturas de controle DEVEM ir na mesma linha, e chaves de fechamento DEVE ir na próxima linha após o corpo.
 
-### 1.1. Example
+- Parênteses de abertura para estruturas de controle NÃO DEVE ter um espaço após eles, e parênteses para fechamento de estruturas de controle NÃO DEVE ter um espaço antes.
+-
+### 1.1. Exemplo
 
-This example encompasses some of the rules below as a quick overview:
+Este exemplo abrange algumas das regras como uma visão geral e rápida:
 
 ~~~php
 <?php
@@ -80,12 +78,12 @@ class Foo extends Bar implements FooInterface
 }
 ~~~
 
-2. General
+2. Geral
 ----------
 
-### 2.1. Basic Coding Standard
+### 2.1. Padrão básico de codificação
 
-Code MUST follow all rules outlined in [PSR-1].
+O código DEVE seguir todas as regras [PSR-1].
 
 ### 2.2. Files
 
