@@ -25,25 +25,19 @@ As regras de estilo aqui são derivadas de pontos comuns entre os vários projet
 1. Visão Geral
 -----------
 
-- O código DEVE seguir um "guia de estilo de codificação" PSR [PSR-1].
+- O código DEVE seguir um "guia de estilo de codificação" [PSR-1].
 
 - Código deve usar 4 espaços para recuo, não tabs.
 
-- There MUST NOT be a hard limit on line length; the soft limit MUST be 120
-  characters; lines SHOULD be 80 characters or less.
+- NÃO DEVE possuir um limite rígido do comprimento da linha;  Um limite DEVE ser flexível de 120 caracteres; Linhas DEVEM ser mais ou menos de 80 caracteres.
 
-- There MUST be one blank line after the `namespace` declaration, and there
-  MUST be one blank line after the block of `use` declarations.
+- DEVE haver uma linha em branco após uma declaração 'namespace', e DEVE haver uma linha em branco após o bloco 'use' de declarações;
 
-- Opening braces for classes MUST go on the next line, and closing braces MUST
-  go on the next line after the body.
+- Abrir chaves para as classes DEVE ser na próxima linha, e chaves de fechamento DEVE ir na linha próxima após o corpo. 
 
-- Opening braces for methods MUST go on the next line, and closing braces MUST
-  go on the next line after the body.
+- Abrir chaves para os métodos DEVE ser na próxima linha, e chaves de fechamento DEVE ir na próxima linha após o corpo.
 
-- Visibility MUST be declared on all properties and methods; `abstract` and
-  `final` MUST be declared before the visibility; `static` MUST be declared
-  after the visibility.
+- A visibilidade DEVE ser declarada em todas as propriedades e métodos; 'Abstract' e 'Final' DEVEM ser declarados antes da visibilidade; 'Static' DEVE ser declarado após a visibilidade. 
 
 - Control structure keywords MUST have one space after them; method and
   function calls MUST NOT.
