@@ -1,6 +1,8 @@
 ## Metodologias Ágeis
 
-Para o desenvolvimento deste projeto serão utilizados elementos das metodologias ágeis Scrum e Extreme Programming. Tendo como base o Scrum e mesclando com alguns elementos do XP.
+Para o desenvolvimento deste projeto serão utilizados elementos das metodologias
+ágeis Scrum e Extreme Programming. Tendo como base o Scrum e mesclando
+com alguns elementos do XP.
 
 ### Scrum
 #### Papéis
@@ -22,12 +24,14 @@ Adotamos as seguintes práticas do XP:
 
 - Pareamento
 - Refatoração
+- Poker planning
 - Integração Contínua
 - Código Coletivo
 - Código Padronizado
 
 ## Ferramentas
-Para auxílio no desenvolvimento e gerenciamento da equipe utilizamos também as seguintes ferramentas:
+Para auxílio no desenvolvimento e gerenciamento da equipe utilizaremos também as
+seguintes ferramentas:
 - Burndown Chart
 - Quadro Kanban
 - Quadro de Conhecimento
