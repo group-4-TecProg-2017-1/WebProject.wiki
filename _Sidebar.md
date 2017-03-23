@@ -7,6 +7,7 @@
 
 ### Project management
 
+* [Development Methodology]() ([pt-br]())
 * [Schedule](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Schedule) ([pt-br](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Cronograma))
 
 ### Development artifacts
