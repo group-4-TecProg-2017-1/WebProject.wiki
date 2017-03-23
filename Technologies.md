@@ -42,6 +42,8 @@ GitHub is a web-based Git or version control repository and Internet hosting ser
 
 ## 5. ZenHub
 
+ZenHub is a browser extension that adds powerful management tools directly on the interface of GitHub, allowing faster, more visual and more organized collaborations.
+
 ---
 
 ## 6. (Static Analysis Tool)
