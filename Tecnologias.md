@@ -5,7 +5,7 @@
 ### Histórico de versão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-20/03/2017|1.0|Criação do documento| João
+20/03/2017|1.0|Criação do documento| João Pedro
 
 ---
 
