@@ -5,7 +5,7 @@
 ### Version history
 Data|Version|Description|Author
 -----|------|---------|-------
-20/03/2017|1.0|Document creation| João 
+20/03/2017|1.0|Document creation| João Pedro 
 
 ---
 
