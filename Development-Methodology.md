@@ -3,7 +3,7 @@
 For the development of this project will be used elements of agile Scrum and
 Extreme Programming. Based on the Scrum and merging with some elements of XP.
 
-###Scrum
+### Scrum
 #### Roles
 - Product Owner
 - Scrum Master
@@ -30,7 +30,7 @@ We have adopted the following practices of XP:
 - Collective code
 - Coding standard
 
-##Tools
+## Tools
 To aid in the development and management of the team we also will use the following tools:
 - Burndown Chart
 - Kanban board
