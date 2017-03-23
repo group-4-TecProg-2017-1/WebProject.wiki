@@ -85,7 +85,7 @@ class Foo extends Bar implements FooInterface
 
 O código DEVE seguir todas as regras [PSR-1].
 
-### 2.2. Files
+### 2.2. Arquivos
 
 All PHP files MUST use the Unix LF (linefeed) line ending.
 
