@@ -11,7 +11,8 @@ Data|Versão|Descrição|Autor
 
 ## 1. PHP 7
 
-PHP é uma popular linguagem de script para propósitos gerais que é especialmente adequada para desenvolvimento web. PHP é a mais popular linguagem de programação de servidor com 82,6% de participação no mercado. Aqui estão alguns sites populares que usam PHP:
+<p align="justify">PHP é uma popular linguagem de script para propósitos gerais que é especialmente adequada para desenvolvimento web. PHP é a mais popular linguagem de programação de servidor com 82,6% de participação no mercado. Aqui estão alguns sites populares que usam PHP:</p>
+
 * Facebook
 * Wikipedia
 * WordPress
@@ -22,7 +23,7 @@ PHP é uma popular linguagem de script para propósitos gerais que é especialme
 
 ## 2. Laravel 5.4
 
-Laravel é um framework livre, de código aberto e projetado para o desenvolvimento de aplicações web com a linguagem PHP seguindo o padrão arquitetural modelo-visão-controle (MVC). Algumas das funcionalidades do Laravel são o sistema de modular de pacotes com gerenciador dedicado de dependências, as diferentes maneiras de acessar os bancos de dados relacionais, as ferramentas que ajudam na manutenção e na implantação da aplicação e a sua orientação em direção ao açúcar sintático. O Laravel foi considerado o melhor framework de desenvolvimento para a linguagem PHP de acordo com o score do site G2Crowd.
+<p align="justify">Laravel é um framework livre, de código aberto e projetado para o desenvolvimento de aplicações web com a linguagem PHP seguindo o padrão arquitetural modelo-visão-controle (MVC). Algumas das funcionalidades do Laravel são o sistema de modular de pacotes com gerenciador dedicado de dependências, as diferentes maneiras de acessar os bancos de dados relacionais, as ferramentas que ajudam na manutenção e na implantação da aplicação e a sua orientação em direção ao açúcar sintático. O Laravel foi considerado o melhor framework de desenvolvimento para a linguagem PHP de acordo com o score do site G2Crowd.</p>
 
 (Fonte: [G2Crowd](https://www.g2crowd.com/categories/php-web-frameworks?utf8=%E2%9C%93&order=g2_score))
 
@@ -30,15 +31,20 @@ Laravel é um framework livre, de código aberto e projetado para o desenvolvime
 
 ## 3. Composer
 
-Composer é um gerenciador de pacotes em nível de aplicativo para a linguagem de programação PHP que fornece um formato padrão para gerenciar dependências de software PHP e as bibliotecas necessárias.
+<p align="justify">Composer é um gerenciador de pacotes em nível de aplicativo para a linguagem de programação PHP que fornece um formato padrão para gerenciar dependências de software PHP e as bibliotecas necessárias.</p>
 
 ---
 
 ## 4. GitHub
 
-GitHub é uma versão do Git baseada na web ou um repositório de controle de versão e serviço de hospedagem na Internet. Ela oferece todo o controle de versão distribuído e a funcionalidade do Git de gerência de código-fonte (source code management - SCM) assim como adiciona as suas próprias funcionalidades. Ela fornece controle de acesso e vários recursos de colaboração como rastreamento de bugs, pedido de colaboração, gerenciamento de tarefas e wikis para cada projeto.
+<p align="justify">GitHub é uma versão do Git baseada na web ou um repositório de controle de versão e serviço de hospedagem na Internet. Ela oferece todo o controle de versão distribuído e a funcionalidade do Git de gerência de código-fonte (source code management - SCM) assim como adiciona as suas próprias funcionalidades. Ela fornece controle de acesso e vários recursos de colaboração como rastreamento de bugs, pedido de colaboração, gerenciamento de tarefas e wikis para cada projeto.</p>
 
 ---
 
-## 5 (Ferramenta de análise estática)
+## 5. ZenHub
 
+<p align="justify">ZenHub é uma extensão para navegadores que adiciona robustas ferramentas de gerenciamento diretamente na interface do GitHub, fazendo com que as colaborações com projetos sejam mais rápidas, mais visuais e menos desorganizadas.</p>
+
+---
+
+## 6. (Ferramenta de análise estática)
