@@ -4,6 +4,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 20/03/2017|1.0|Criação do documento "Tradução em andamento"| Ebenezer
+23/03/2017|1.1|Adição da categoria "Comentários"| Atilla Gallio
 
 ---
 
@@ -596,8 +597,28 @@ $foo->bar(
 );
 ~~~
 
+7. Comentários
+--------------
 
-7. Conclusion
+Serão utilizados comentários acima de todos os métodos explicando o que o método faz, identificando todos os tipos das variaveis que serão recebidas pelo parametro e por fim mostrando o tipo do retorno. Seguindo o seguinte padrão.
+
+~~~php
+/**
+ * Register a binding with the container.
+ *
+ * @param  string|array  $abstract
+ * @param  \Closure|string|null  $concrete
+ * @param  bool  $shared
+ * @return void
+ */
+
+public function bind($abstract, $concrete = null, $shared = false)
+{
+    //
+}
+~~~
+
+8. Conclusion
 --------------
 
 There are many elements of style and practice intentionally omitted by this
