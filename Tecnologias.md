@@ -6,6 +6,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 20/03/2017|1.0|Criação do documento| João Pedro
+22/03/2017|1.1|Adição de tecnologias Frontend| Atilla Gallio
 
 ---
 
@@ -47,4 +48,26 @@ Data|Versão|Descrição|Autor
 
 ---
 
-## 6. (Ferramenta de análise estática)
+## 6. HTML
+
+<p align="justify"> HTML(Linguagem de Marcação de Hipertexto) é uma linguagem de marcação utilizada na construção de páginas na Web, auxiliando no desenvolvimento da interface. Documentos HTML podem ser interpretados por navegadores.</p>
+
+---
+
+## 7. CSS
+
+<p align="justify"> Cascading Style Sheets(CSS) é uma linguagem de folhas de estilo utilizada para definir a apresentação de documentos escritos em uma linguagem de marcação, como HTML ou XML. O seu principal benefício é a separação entre o formato e o conteúdo de um documento.</p>
+
+---
+
+## 8. Twitter Bootstrap
+
+<p align="justify">Bootstrap é um framework front-end open-source que ajuda no desenvolvimento de websites e aplicações web. Ele contém templates HTML E CSS para tipografias, formulários, botões, navegação e outros componentes de interface. Além disso, também possui extenções JavaScript opcionais.</p>
+
+---
+
+## 9. Javascript
+
+<p align="justify">JavaScript é uma linguagem de programação interpretada, Foi originalmente implementada como parte dos navegadores web para que scripts pudessem ser executados do lado do cliente e interagissem com o usuário sem a necessidade deste script passar pelo servidor.</p>
+
+## 10. (Ferramenta de análise estática)
