@@ -18,11 +18,17 @@ Para o desenvolvimento deste projeto serão utilizados elementos das metodologia
 - Product Backlog
 - Sprint Backlog
 ### Extreme Programming(XP)
-#### Pareamento
-#### Refatoração
+Adotamos as seguintes práticas do XP:
+
+- Pareamento
+- Refatoração
+- Integração Contínua
+- Código Coletivo
+- Código Padronizado
 
 ## Ferramentas
-#### Burndown Chart
-#### Quadro Kanban
-#### Quadro de Conhecimento
-#### Quadro de Disponibilidade
+Para auxílio no desenvolvimento e gerenciamento da equipe utilizamos também as seguintes ferramentas:
+- Burndown Chart
+- Quadro Kanban
+- Quadro de Conhecimento
+- Quadro de Disponibilidade
