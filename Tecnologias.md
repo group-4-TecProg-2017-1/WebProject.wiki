@@ -43,7 +43,7 @@ Data|Versão|Descrição|Autor
 
 ## 5. ZenHub
 
-<p align="justify">ZenHub é uma extensão para navegadores que adiciona robustas ferramentas de gerenciamento diretamente na interface do GitHub, fazendo com que as colaborações com projetos sejam mais rápidas, mais visuais e menos desorganizadas.</p>
+<p align="justify">ZenHub é uma extensão para navegadores que adiciona robustas ferramentas de gerenciamento diretamente na interface do GitHub, fazendo com que as colaborações com projetos sejam mais rápidas, mais visuais e mais organizadas.</p>
 
 ---
 
