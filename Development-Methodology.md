@@ -1,9 +1,14 @@
 ## Agile Methodologies
 
 For the development of this project will be used elements of agile Scrum and
-Extreme Programming. Based on the Scrum and merging with some elements of XP.
+Extreme Programming. Based on the Scrum and merging with some elements of XP. Bellow are described how they were adapted for project.
 
 ### Scrum
+
+**What is Scrum?**
+
+Scrum is a development methodology that fits with agile methods...This methodology continues to be used actually(today) and is good option to small teams looking to be self-manageable. With objective to have organized teams that constantly procude efficiently and are ready to deal with problems that arise during the course of the project we chose to apply Scrum, that tries to solve the problems mentioned above (Methodology Scrum). The team is focused on collaborating with project to have always a functional software. Although everyone is programming, two more roles will be mentioned below, as well as explaining what each role will do.
+
 #### Roles
 - Product Owner
 - Scrum Master
