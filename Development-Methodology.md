@@ -15,7 +15,7 @@ Scrum is a development methodology that fits with agile methods. These arose a 1
 - **Development Team.** Team that develops the functionalities and tests of the same. Responsible for ensuring the quality of the code, applying programming techniques and practicing continuous integration.
 
 #### Events
-- Sprint Planning
+- **Sprint Planning.** Meeting where general aspects of sprint are discussed such as backlog priorization, pairing pairs and acceptance criteria defined by the PO.
 - Sprint
 - Daily Meetings
 - Sprint Review
