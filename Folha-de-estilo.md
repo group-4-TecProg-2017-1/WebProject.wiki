@@ -133,8 +133,6 @@ Quando existir, todas as declarações 'use' DEVEM seguir a declaração 'namesp
 
 DEVE haver uma palavra-chave 'use' por declaração.
 
-There MUST be one blank line after the `use` block.
-
 Deve haver uma linha em branco após o bloco 'use'.
 
 Por exemplo:
