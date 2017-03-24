@@ -31,7 +31,12 @@ Evento onde é apresentado os resultados da sprint.
 Conjunto das histórias de usuário de todo o projeto, incluindo possíveis novas histórias oriundas das sprints.
 - **Sprint Backlog**.
 Histórias de usuário selecionadas do Product Backlog para desenvolvimento na sprint.
+
 ### Extreme Programming(XP)
+
+# O que é XP?  
+
+
 Adotamos as seguintes práticas do XP:
 
 - **Programação em Par**.
