@@ -34,8 +34,8 @@ Histórias de usuário selecionadas do Product Backlog para desenvolvimento na s
 
 ### Extreme Programming(XP)
 
-# O que é XP?  
-
+#### O que é XP?  
+É uma metologia de desenvolvimento ágil que foi criada nos Estados Unidos no final da década de 90 e continua fazendo sucesso em diversos países nos dias de hoje. O resultado de seu sucesso é devido ao fato de conseguir com menos tempo e com um custo menor melhorar a qualidade de sistemas. Pensando a respeito de equipes e códigos bem organizados e manutenções menos complexas decidiu-se utilizar algumas boas práticas do XP para alcançar os objetivos citados anteriormente. Foram adotadas as seguintes práticas do XP:
 
 Adotamos as seguintes práticas do XP:
 
