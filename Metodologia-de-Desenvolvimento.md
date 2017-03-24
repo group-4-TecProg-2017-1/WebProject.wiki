@@ -3,9 +3,13 @@
 
 Para o desenvolvimento deste projeto serão utilizados elementos das metodologias
 ágeis Scrum e Extreme Programming. Tendo como base o Scrum e mesclando
-com alguns elementos do XP. A seguir os elementos das metodologias são descritos da forma como foram adaptados para este projeto.
+com alguns elementos do XP. A seguir os elementos das metodologias são descritos da forma como foram adaptados para este projeto. 
 
 ### Scrum
+#### O que é Scrum? 
+Scrum é um metodologia de desenvolvimento que se encaixa com métodos ágeis. Surgiu um 1986 com Takeuchi e Nonaka na área de gerenciamento de projetos em uma empresa de fabricação de automóveis. Esta metodologia continua sendo usada nos dias de hoje e se adequa bem aos times pequenos que procuram ser autogerenciáveis.
+Com o intuito de ter times organizados que produzam constantemente de maneira eficiente e que estejam prontos para lidar com problemas que surgam ao decorrer do projeto escolheu-se aplicar o Scrum que tenta resolver os problemas citados anteriormente. O time está focado em colaborar para que se tenha sempre um software funcional. Apesar de todos estarem programando decidiu-se mais dois papéis que serão citados logo abaixo, além de explicar o que cada papel irá fazer.
+
 #### Papéis
 - **Product Owner**.
 Responsável por verificar se o que está em desenvolvimento está de acordo com os requisitos levantados e se a solução em desenvolvimento atende às expectativas dos interessados no projeto. Gerenciar o backlog e validar histórias de usuário.
