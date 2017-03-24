@@ -35,6 +35,8 @@ Evento onde são levantados os pontos positivos e negativos da sprint, discutido
 Evento onde é apresentado os resultados da sprint.
 
 #### Artefatos
+Os artefatos que serão citados abaixo servirão para dar uma visão ao time do que falta ser implementado e designar desenvolvedores a cada uma das novas funcionalidades.  
+
 - **Product Backlog**.
 Conjunto das histórias de usuário de todo o projeto, incluindo possíveis novas histórias oriundas das sprints.
 - **Sprint Backlog**.
