@@ -2,20 +2,29 @@
 
 Para o desenvolvimento deste projeto serão utilizados elementos das metodologias
 ágeis Scrum e Extreme Programming. Tendo como base o Scrum e mesclando
-com alguns elementos do XP.
+com alguns elementos do XP. A seguir os elementos das metodologias são descritos da forma como foram adaptados para este projeto.
 
 ### Scrum
 #### Papéis
-- **Product Owner**
+- **Product Owner**.
+Responsável por verificar se o que está em desenvolvimento está de acordo com os requisitos levantados e se a solução em desenvolvimento atende às expectativas dos interessados no projeto.
 - **Scrum Master**
+Responsável por garantir que a metodologia esteja sendo seguida pelo time de desenvolvimento. Também participa do time de desenvolvimento.
 - **Development Team**
+Equipe que desenvolve as funcionalidades e testes das mesmas.
 
 #### Eventos
 - **Planejamento da Sprint**
+Reunião onde são discutidas aspectos gerais da sprint como backlog, pareamento. Discutido e ana
 - **Execução da Sprint**
+O próprio desenvolvimento, onde as atividades realmente ocorrem.
 - **Reuniões Diárias**
+Pequenas reuniões em pé, onde cada desenvolvedor dá um feedback para a equipe sobre seu trabalho.
 - **Revisão da Sprint**
+Evento onde são levantados os pontos positivos e negativos da sprint, discutido o que está certo, errado. 
 - **Retrospectiva da Sprint**
+Evento onde é apresentado os resultados da sprint.
+
 #### Artefatos
 - **Product Backlog**.
 Conjunto das histórias de usuário de todo o projeto, incluindo possíveis novas histórias oriundas das sprints.
