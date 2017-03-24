@@ -8,21 +8,21 @@ com alguns elementos do XP. A seguir os elementos das metodologias são descrito
 #### Papéis
 - **Product Owner**.
 Responsável por verificar se o que está em desenvolvimento está de acordo com os requisitos levantados e se a solução em desenvolvimento atende às expectativas dos interessados no projeto. Gerenciar o backlog e validar histórias de usuário.
-- **Scrum Master**
+- **Scrum Master**.
 Responsável por garantir que a metodologia esteja sendo seguida pelo time de desenvolvimento. Acompanhar métricas da equipe, identificar e remover obstáculos. Controlar as reuniões. Também participa do time de desenvolvimento.
-- **Development Team**
+- **Development Team**.
 Equipe que desenvolve as funcionalidades e testes das mesmas. Responsável por garantir a qualidade do código, aplicando as técnicas de programação e praticar a integração contínua.
 
 #### Eventos
-- **Planejamento da Sprint**
+- **Planejamento da Sprint**.
 Reunião onde são discutidas aspectos gerais da sprint como backlog, pareamento. Discutido e ana
-- **Execução da Sprint**
+- **Execução da Sprint**.
 O próprio desenvolvimento, onde as atividades realmente ocorrem.
-- **Reuniões Diárias**
+- **Reuniões Diárias**.
 Pequenas reuniões em pé, onde cada desenvolvedor dá um feedback para a equipe sobre seu trabalho.
-- **Revisão da Sprint**
+- **Revisão da Sprint**.
 Evento onde são levantados os pontos positivos e negativos da sprint, discutido o que está certo, errado. 
-- **Retrospectiva da Sprint**
+- **Retrospectiva da Sprint**.
 Evento onde é apresentado os resultados da sprint.
 
 #### Artefatos
@@ -36,9 +36,9 @@ Adotamos as seguintes práticas do XP:
 - **Programação em Par**.
 Dois desenvolvedores trabalham juntos num mesmo código e diante do mesmo computador. O objetivo é disseminar o conhecimento sobre as tecnologias e diminuir a ocorrência de falhas. Os pares são redefinidos a cada sprint. 
 - **Refatoração**.
-Nesse projeto a refatoração é feita de maneira contínua, ao encontrar um trecho de código que precise ser refatorado o desenvolvedor tem autonomia para fazê-lo imediatamente.
+Nesse projeto a refatoração é feita de maneira contínua, ao encontrar um trecho de código que precise ser refatorado o desenvolvedor tem autonomia para fazê-lo no mesmo momento.
 - **Integração Contínua**.
-
+Os pares devem integrar seus códigos ao sistema frequentemente para que eventuais falhas sejam descobertas e tratadas o mais rápido possível.
 - **Código Coletivo**.
 Os desenvolvedores têm acesso a todo código e podem mudar o que julgarem necessário independente de autorização.
 - **Código Padronizado**.
