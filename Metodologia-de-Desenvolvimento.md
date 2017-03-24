@@ -29,7 +29,7 @@ Refatorar é o ato de alterar o código sem afetar a funcionalidade implementada
 - **Poker planning**.
 - **Integração Contínua**.
 - **Código Coletivo**.
-Os desenvolvedores têm acesso a todo código e podem mudar o que julgarem necessário idependente de altorização.
+Os desenvolvedores têm acesso a todo código e podem mudar o que julgarem necessário independente de autorização.
 - **Código Padronizado**.
 Os padrões de codificação tornam o código homogêneo e facilitam a manutenção. Os padrões de codificação deste projeto estão na folha de estilo do mesmo. 
 
