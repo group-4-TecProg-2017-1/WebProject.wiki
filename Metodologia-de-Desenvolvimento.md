@@ -24,15 +24,15 @@ Equipe que desenvolve as funcionalidades e testes das mesmas. Responsável por g
 
 #### Eventos
 - **Planejamento da Sprint**.
-Reunião onde são discutidas aspectos gerais da sprint como backlog, pareamento. Discutido e ana
+Reunião onde são discutidos aspectos gerais da sprint como priorização do backlog, duplas de pareamento e critérios de aceitação definido pelo PO. 
 - **Execução da Sprint**.
-O próprio desenvolvimento, onde as atividades realmente ocorrem.
+O próprio desenvolvimento no prazo de 1 semana, onde as atividades de produção realmente ocorrem e a funcionalidade planejada é convertida para funcionamento real que possa ser integrado ao produto existente.
 - **Reuniões Diárias**.
-Pequenas reuniões em pé, onde cada desenvolvedor dá um feedback para a equipe sobre seu trabalho.
+Pequenas reuniões em pé, onde cada desenvolvedor dá um feedback para a equipe sobre seu trabalho realizado no dia anterior e o planejado para fazer no dia atual e seguinte.
 - **Revisão da Sprint**.
-Evento onde são levantados os pontos positivos e negativos da sprint, discutido o que está certo, errado. 
+Evento onde o PO, Scrum Master, time de desenvolvimento e até os stakeholders se reunem para ver o incremento de produto gerado e se o que foi implementado realmente atende às expectativas do produto. Caso não tenha atendido, as medidas também são tomadas.    
 - **Retrospectiva da Sprint**.
-Evento onde é apresentado os resultados da sprint.
+Na retrospectiva são levantados os pontos positivos e negativos da sprint além do pontos a melhorar para a próxima sprint. 
 
 #### Artefatos
 Os artefatos que serão citados abaixo servirão para dar uma visão ao time do que falta ser implementado e designar desenvolvedores a cada uma das novas funcionalidades.  
