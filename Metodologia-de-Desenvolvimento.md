@@ -37,23 +37,21 @@ Histórias de usuário selecionadas do Product Backlog para desenvolvimento na s
 #### O que é XP?  
 É uma metologia de desenvolvimento ágil que foi criada nos Estados Unidos no final da década de 90 e continua fazendo sucesso em diversos países nos dias de hoje. O resultado de seu sucesso é devido ao fato de conseguir com menos tempo e com um custo menor melhorar a qualidade de sistemas. Pensando a respeito de equipes e códigos bem organizados e manutenções menos complexas decidiu-se utilizar algumas boas práticas do XP para alcançar os objetivos citados anteriormente. Foram adotadas as seguintes práticas do XP:
 
-Adotamos as seguintes práticas do XP:
-
 - **Programação em Par**.
-Dois desenvolvedores trabalham juntos num mesmo código e diante do mesmo computador. O objetivo é disseminar o conhecimento sobre as tecnologias e diminuir a ocorrência de falhas. Os pares são redefinidos a cada sprint. 
+Dois desenvolvedores trabalham juntos num mesmo código e diante do mesmo computador. O objetivo é disseminar o conhecimento, principalmente o tácito, sobre as tecnologias e diminuir a ocorrência de falhas utilizando a técnica de verificação. Os pares são redefinidos a cada sprint. 
 - **Refatoração**.
-Nesse projeto a refatoração é feita de maneira contínua, ao encontrar um trecho de código que precise ser refatorado o desenvolvedor tem autonomia para fazê-lo no mesmo momento.
+Nesse projeto a refatoração é feita de maneira contínua, ao encontrar um trecho de código que precise ser refatorado o desenvolvedor tem autonomia para fazê-lo no mesmo momento. Lembrando que devem ser aplicadas as técnicas de programação.
 - **Integração Contínua**.
 Os pares devem integrar seus códigos ao sistema frequentemente para que eventuais falhas sejam descobertas e tratadas o mais rápido possível.
 - **Código Coletivo**.
-Os desenvolvedores têm acesso a todo código e podem mudar o que julgarem necessário independente de autorização.
+Os desenvolvedores têm acesso a todo código e podem mudar o que julgarem necessário independente de autorização, mas só deve ser mantido o que está de acordo com a folha de estilo que foi definida.
 - **Código Padronizado**.
 Os padrões de codificação deste projeto estão na folha de estilo do mesmo. 
 
 ## Ferramentas adicionais
 Para auxílio no desenvolvimento e gerenciamento da equipe utilizaremos também as
 seguintes ferramentas:
-- **Burndown Chart**. Usado para gerar feedback do andamento do projeto.
+- **Burndown Chart**. Usado para gerar feedback do andamento do projeto, mostrando um gráfico das funcionalidades que estão planejadas de acordo com o tempo planejado.
 - **Quadro Kanban**. Para gerenciar o andamento das atividades dentro das sprints.
 - **Quadro de Conhecimento**. Usado para ter um feedback de como está evoluindo o conhecimento da equipe e para planejar pareamentos posteriores.
 - **Quadro de Disponibilidade**. Para definir as datas e horários das reuniões e auxiliar na definição dos pares.
