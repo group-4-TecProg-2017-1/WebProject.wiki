@@ -11,8 +11,8 @@ Scrum is a development methodology that fits with agile methods. These arose a 1
 
 #### Roles
 - **Product Owner.** Responsible for verifying that what is in development complies with requirements raises and is a developing solution for the expectations of stakeholders without project. Manage user feedback: This is responsible for defining the acceptance criteria for each sprint and is also a person who should be sought to ask questions about what the client expects to be developed, so that there is no conflict and not conformities.
-- Scrum Master
-- Development Team
+- **Scrum Master.** Reponsible for ensuring that the methodology is being followed by the development team. Track team metrics, identify and remove obstacles. Control the meetings. He also participates in the development team. It needs to be changed every week and has the role of talking to developers to motivate them to schedule and maintain a regular continuity of commits.
+- **Development Team.** Team that develops the functionalities and tests of the same. Responsible for ensuring the quality of the code, applying programming techniques and practicing continuous integration.
 
 #### Events
 - Sprint Planning
