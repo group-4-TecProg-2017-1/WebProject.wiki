@@ -115,29 +115,29 @@ O código DEVE usar recuo de 4 espaços, e não deve usar tabs para recuo.
 > problemas com diffs, patches, histórico e anotações. O uso de espaços 
 > também facilita a inserção de sub-indentação para alinhamento das inter-linhas
 
-### 2.5. Keywords e True/False/Null
+### 2.5. Palavras-chave e True/False/Null
 
-PHP [keywords] MUST be in lower case.
+Em PHP Palavras-Chave[keywords] DEVEM ser minúsculas. 
 
-The PHP constants `true`, `false`, and `null` MUST be in lower case.
+As constantes do PHP 'true', 'false', e 'null' DEVEM ser minúsculas
 
-[keywords]: http://php.net/manual/en/reserved.keywords.php
+Plavras-Chave [keywords]: http://php.net/manual/en/reserved.keywords.php
 
 
-
-3. Namespace and Use Declarations
+3. Declarações de 'namespace' e 'use'
 ---------------------------------
 
-When present, there MUST be one blank line after the `namespace` declaration.
+Quando existir, deve HAVER uma linha em branco após a declaração 'namespace'.
 
-When present, all `use` declarations MUST go after the `namespace`
-declaration.
+Quando existir, todas as declarações 'use' DEVEM seguir a declaração 'namespace'.
 
-There MUST be one `use` keyword per declaration.
+DEVE haver uma palavra-chave 'use' por declaração.
 
 There MUST be one blank line after the `use` block.
 
-For example:
+Deve haver uma linha em branco após o bloco 'use'.
+
+Por exemplo:
 
 ~~~php
 <?php
@@ -152,18 +152,17 @@ use OtherVendor\OtherPackage\BazClass;
 ~~~
 
 
-4. Classes, Properties, and Methods
+4. Classes, Propriedades, e Métodos
 -----------------------------------
 
-The term "class" refers to all classes, interfaces, and traits.
+O termo "Classe" refere-se a TODAS as  classes, interfaces, e traits.
 
-### 4.1. Extends and Implements
+### 4.1. 'Extends' e 'Implements'
 
-The `extends` and `implements` keywords MUST be declared on the same line as
-the class name.
+As palavras-chave 'extends' e 'implements' devem ser declaradas na mesma linha que o nome da Classe. 
 
-The opening brace for the class MUST go on its own line; the closing brace
-for the class MUST go on the next line after the body.
+A chave de abertura para a Classe DEVE ir em sua própria linha;
+A chave de fechamento para a Classe DEVE ir na linha seguinte após o corpo.
 
 ~~~php
 <?php
@@ -179,9 +178,7 @@ class ClassName extends ParentClass implements \ArrayAccess, \Countable
 }
 ~~~
 
-Lists of `implements` MAY be split across multiple lines, where each
-subsequent line is indented once. When doing so, the first item in the list
-MUST be on the next line, and there MUST be only one interface per line.
+As listas de `implements` PODEM ser divididas em várias linhas, onde cada linha subseqüente é recuada uma vez. Ao fazê-lo, o primeiro item na lista DEVE estar na próxima linha, e deve HAVER apenas uma interface por linha.
 
 ~~~php
 <?php
@@ -200,18 +197,15 @@ class ClassName extends ParentClass implements
 }
 ~~~
 
-### 4.2. Properties
+### 4.2. Propriedades
 
-Visibility MUST be declared on all properties.
+A visibilidade DEVE ser declarada em todas as propriedades.
 
-The `var` keyword MUST NOT be used to declare a property.
+A palavra-chave `var` NÃO DEVE ser usada para declarar uma propriedade.
 
-There MUST NOT be more than one property declared per statement.
+NÃO DEVE haver mais de uma propriedade declarada por declaração.
 
-Property names SHOULD NOT be prefixed with a single underscore to indicate
-protected or private visibility.
-
-A property declaration looks like the following.
+Uma declaração de propriedade é semelhante à seguinte.
 
 ~~~php
 <?php
@@ -223,7 +217,7 @@ class ClassName
 }
 ~~~
 
-### 4.3. Methods
+### 4.3. Métodos
 
 Visibility MUST be declared on all methods.
 
