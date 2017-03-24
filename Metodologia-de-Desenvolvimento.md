@@ -60,3 +60,9 @@ seguintes ferramentas:
 - **Quadro de Conhecimento**. Usado para ter um feedback de como está evoluindo o conhecimento da equipe e para planejar pareamentos posteriores.
 - **Quadro de Disponibilidade**. Para definir as datas e horários das reuniões e auxiliar na definição dos pares.
 - **Poker planning**. Usamos para priorizar as histórias de usuário no planejamento da sprint.
+
+## Referências
+
+(1) <a href="http://scrummethodology.com/">MetodologiaScrum </a>
+(2) <a href="https://pt.wikipedia.org/wiki/Scrum_(desenvolvimento_de_software)#Hist.C3.B3ria">Scrum (Desenvolvimento de software)</a>
+(3)
