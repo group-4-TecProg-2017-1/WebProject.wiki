@@ -8,7 +8,7 @@ com alguns elementos do XP. A seguir os elementos das metodologias são descrito
 ### Scrum
 #### O que é Scrum? 
 Scrum é um metodologia de desenvolvimento que se encaixa com métodos ágeis. Surgiu um 1986 com Takeuchi e Nonaka na área de gerenciamento de projetos em uma empresa de fabricação de automóveis
-(<a href="https://pt.wikipedia.org/wiki/Scrum_(desenvolvimento_de_software)#Hist.C3.B3ria">Scrum (Desenvolvimento de software)</a>). 
+(<a href="https://pt.wikipedia.org/wiki/Scrum_(desenvolvimento_de_software)#Hist.C3.B3ria">Scrum (Desenvolvimento de software</a>). 
 Esta metodologia continua sendo usada nos dias de hoje e se adequa bem aos times pequenos que procuram ser autogerenciáveis.
 Com o intuito de ter times organizados que produzam constantemente de maneira eficiente e que estejam prontos para lidar com problemas que surgam ao decorrer do projeto escolheu-se aplicar o Scrum que tenta resolver os problemas citados anteriormente
 (<a href="http://scrummethodology.com/">MetodologiaScrum </a>).
