@@ -87,39 +87,35 @@ O código DEVE seguir todas as regras [PSR-1].
 
 ### 2.2. Arquivos
 
-All PHP files MUST use the Unix LF (linefeed) line ending.
+TODOS arquivos PHP DEVEM usar o Unix LF (linefeed), fim da linha. 
 
-All PHP files MUST end with a single blank line.
+TODOS arquivos PHP DEVEM terminar com uma única linha em branco. 
 
-The closing `?>` tag MUST be omitted from files containing only PHP.
+A tah '?>' de fechamento DEVE ser omitida em arquivos contendo apenas PHP.
 
-### 2.3. Lines
+### 2.3. Linhas
 
-There MUST NOT be a hard limit on line length.
+NÃO DEVE possuir um limite rígido no comprimento da linha.
 
-The soft limit on line length MUST be 120 characters; automated style checkers
-MUST warn but MUST NOT error at the soft limit.
+O limite flexível no comprimento da linha DEVE ser de 120 caracteres; Verificadores de estilo automatizado DEVEM alertar, mas NÃO como um erro de limite flexível.
 
-Lines SHOULD NOT be longer than 80 characters; lines longer than that SHOULD
-be split into multiple subsequent lines of no more than 80 characters each.
+As linhas NÃO DEVEM ter mais de 80 caracteres; Linhas com mais que isso DEVEM ser divididas em várias linhas subsequentes de no máximo 80 caracteres cada.
 
-There MUST NOT be trailing whitespace at the end of non-blank lines.
+NÃO DEVE haver espaço em branco ao final de linhas não em branco. 
 
-Blank lines MAY be added to improve readability and to indicate related
-blocks of code.
+Linhas em branco PODEM ser adicionadas para melhorar a legibilidade e para blocos de código.
 
-There MUST NOT be more than one statement per line.
+NÃO DEVE haver mais de uma declaração por linha. 
 
-### 2.4. Indenting
+### 2.4. Indentação
 
-Code MUST use an indent of 4 spaces, and MUST NOT use tabs for indenting.
+O código DEVE usar recuo de 4 espaços, e não deve usar tabs para recuo.
 
-> N.b.: Using only spaces, and not mixing spaces with tabs, helps to avoid
-> problems with diffs, patches, history, and annotations. The use of spaces
-> also makes it easy to insert fine-grained sub-indentation for inter-line
-> alignment.
+> Nota: Utilizar apenas espaços, e não misturar espaços com tabs, ajuda a evitar 
+> problemas com diffs, patches, histórico e anotações. O uso de espaços 
+> também facilita a inserção de sub-indentação para alinhamento das inter-linhas
 
-### 2.5. Keywords and True/False/Null
+### 2.5. Keywords e True/False/Null
 
 PHP [keywords] MUST be in lower case.
 
