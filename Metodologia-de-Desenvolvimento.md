@@ -16,11 +16,11 @@ O time está focado em colaborar para que se tenha sempre um software funcional.
 
 #### Papéis
 - **Product Owner**.
-Responsável por verificar se o que está em desenvolvimento está de acordo com os requisitos levantados e se a solução em desenvolvimento atende às expectativas dos interessados no projeto. Gerenciar o backlog e validar histórias de usuário.
+Responsável por verificar se o que está em desenvolvimento está de acordo com os requisitos levantados e se a solução em desenvolvimento atende às expectativas dos interessados no projeto. Gerenciar o backlog e validar histórias de usuário. Este é o responsável por definir os critérios de aceitação de cada sprint e também é a pessoa que deve ser procurada para tirar dúvidas sobre o que é que o cliente espera que seja desenvolvido, para que não haja conflito e não conformidades.
 - **Scrum Master**.
-Responsável por garantir que a metodologia esteja sendo seguida pelo time de desenvolvimento. Acompanhar métricas da equipe, identificar e remover obstáculos. Controlar as reuniões. Também participa do time de desenvolvimento.
+Responsável por garantir que a metodologia esteja sendo seguida pelo time de desenvolvimento. Acompanhar métricas da equipe, identificar e remover obstáculos. Controlar as reuniões. Também participa do time de desenvolvimento. Deve ser trocado a cada semana e tem o papel de conversar com os desenvolvedores para motivá-los a programar e manter uma continuidade regular de commits.
 - **Development Team**.
-Equipe que desenvolve as funcionalidades e testes das mesmas. Responsável por garantir a qualidade do código, aplicando as técnicas de programação e praticar a integração contínua.
+Equipe que desenvolve as funcionalidades e testes das mesmas. Responsável por garantir a qualidade do código, aplicando as técnicas de programação e praticar a integração contínua. 
 
 #### Eventos
 - **Planejamento da Sprint**.
