@@ -7,11 +7,11 @@ com alguns elementos do XP. A seguir os elementos das metodologias são descrito
 ### Scrum
 #### Papéis
 - **Product Owner**.
-Responsável por verificar se o que está em desenvolvimento está de acordo com os requisitos levantados e se a solução em desenvolvimento atende às expectativas dos interessados no projeto.
+Responsável por verificar se o que está em desenvolvimento está de acordo com os requisitos levantados e se a solução em desenvolvimento atende às expectativas dos interessados no projeto. Gerenciar o backlog e validar histórias de usuário.
 - **Scrum Master**
-Responsável por garantir que a metodologia esteja sendo seguida pelo time de desenvolvimento. Também participa do time de desenvolvimento.
+Responsável por garantir que a metodologia esteja sendo seguida pelo time de desenvolvimento. Acompanhar métricas da equipe, identificar e remover obstáculos. Controlar as reuniões. Também participa do time de desenvolvimento.
 - **Development Team**
-Equipe que desenvolve as funcionalidades e testes das mesmas.
+Equipe que desenvolve as funcionalidades e testes das mesmas. Responsável por garantir a qualidade do código, aplicando as técnicas de programação e praticar a integração contínua.
 
 #### Eventos
 - **Planejamento da Sprint**
