@@ -17,8 +17,10 @@ com alguns elementos do XP.
 - **Revisão da Sprint**
 - **Retrospectiva da Sprint**
 #### Artefatos
-- **Product Backlog**
-- **Sprint Backlog**
+- **Product Backlog**.
+Conjunto das histórias de usuário de todo o projeto, incluindo possíveis novas histórias oriundas das sprints.
+- **Sprint Backlog**.
+Histórias de usuário selecionadas do Product Backlog para desenvolvimento na sprint.
 ### Extreme Programming(XP)
 Adotamos as seguintes práticas do XP:
 
