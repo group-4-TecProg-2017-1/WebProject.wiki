@@ -1,4 +1,4 @@
-## Web Project
+![ajuda.me](http://i.imgur.com/YyHfgiE.png)
 
 Project of the course Programming Techniques as part of the undergraduate major in Software Engineering at University of Brasilia.
 
