@@ -13,7 +13,17 @@
 ### Development artifacts
 * [Vision](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Vision) ([pt-br](https://github.com/group-4-TecProg-2017-1/WebProject/wiki/Documento-de-Visao))
 
+#### Sprints
 
-
-
-
+1. **Sprint 0:**    
+   i. [Planejamento]()    
+   ii. Resultados    
+2. **Sprint 1:**    
+   i. [Planejamento]()    
+   ii. Resultados    
+3. **Sprint 2:**    
+   i. [Planejamento]()    
+   ii. Resultados    
+4. **Sprint 3:**    
+   i. [Planejamento]()    
+   ii. Resultados    
